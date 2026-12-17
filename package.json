@@ -1,0 +1,14 @@
+{
+  "name": "umbrella-excuse",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "One line in the umbrella's own voice, explaining why it vanished in the rain.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
